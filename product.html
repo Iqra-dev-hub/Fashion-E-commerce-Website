@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadCo - The Catalogues</title>
+    <style>
+        table,tr,td,th{
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+       <header>
+       <h1>ThreadCo</h1>
+        
+       <nav>
+     <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="productdetail.html">Product details</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="">Cart(0)</a></li>
+        
+     </ul>  
+       </nav>
+       
+        </header>
+        
+     
+
+    
+    <main>
+        <section id="Catalogue">
+            <h2>The Catalogue</h2>
+            <p>New drops Every Friday. <strong>Limited stock. No restock.</strong> Ever.</p>
+            <p>showing <strong>8 products.</strong></p>
+    
+        </section>
+
+
+      <div id="product-layout">
+          <section id="sidebar">
+            <h2>Filter By</h2>
+            <hr>
+            <h3>Category</h3>
+            <ul>
+                <li>
+                    <input type="checkbox" id="t-shirt">
+                    <label for="t-shirt">T-shirt</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="Cap">
+                    <label for="Cap">Cap</label>
+                </li>
+
+            
+                <li>
+                    <input type="checkbox" id="cargo pants">
+                    <label for="cargo pants">Cargo pants</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="hoodie">
+                    <label for="hoodie"> Hoodie</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="Accessories">
+                    <label for="Accessories">Accessories</label>
+                </li>
+
+            </ul>
+            <h3>Price range (&#8377;)</h3>
+            <label for="Min">Min:</label>
+            <input type="number" name="Min" id="Min" Min="0" placeholder="1">
+            <br><br>
+            <label for="Max">Max:</label>
+            <input type="number" name="Max" id="Max" Max="10" placeholder="10">
+
+            <h3>Sort by</h3>
+            <select name="sort-by" id="sort-by">
+                <option value="">Most popular</option>
+                <option value="">Price: High to low</option>
+                <option value="">Price: Low to high</option>
+                <option value="">Newest first</option>
+                <br><br>
+                <button>Apply filter</button>
+                <button>Clear all</button>
+
+            </select>
+
+        </section>
+        <section id="products">
+            <h2>All Products</h2>
+            <div class="grid">
+                  <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/61w6tzMVuRL._SY879_.jpg" width="400" height="600" alt="">
+                   
+                    
+                    <figcaption>Oversized  drop tee volume.3</figcaption>
+                </figure>
+                <h3>Oversized Drop tee volume.3</h3>
+                <p>Category: T-shirts</p>
+                <p>price: <strong>&#8377;799</strong>  <strike>&#8377;1199</strike></p>
+                <p><mark>33% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article>
+
+              <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/81cQg40PI7L._SX679_.jpg" width="400" height="400" alt="">
+                   
+                    
+                    <figcaption>orange street style unisex cap</figcaption>
+                </figure>
+                <h3> orange stylish cap</h3>
+                <p>Category: unisex cap</p>
+                <p>price: <strong>&#8377;199</strong>  <strike>&#8377;299</strike></p>
+                <p><mark>33% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article>
+
+              <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/71NhMoiB29L._SY879_.jpg" width="400" height="550" alt="">
+                   
+                    
+                    <figcaption>Oversized black hoodie</figcaption>
+                </figure>
+                <h3>Oversized free style Hoodie for men</h3>
+                <p>Category: Hoodie</p>
+                <p>price: <strong>&#8377;499</strong>  <strike>&#8377;699</strike></p>
+                <p><mark>29% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article>
+
+              <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/61kGKckAGjL._SY879_.jpg"  width="400" height="600" alt="">
+                   
+                    
+                    <figcaption>Cargo Denim pants for men</figcaption>
+                </figure>
+                <h3>Blue Denim cargo pants for men</h3>
+                <p>Category: cargo pants for men</p>
+                <p>price: <strong>&#8377;699</strong>  <strike>&#8377;999</strike></p>
+                <p><mark>30% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article>
+
+               <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/71NhMoiB29L._SY879_.jpg" width="400" height="550" alt="">
+                   
+                    
+                    <figcaption>Oversized black hoodie</figcaption>
+                </figure>
+                <h3>Oversized free style Hoodie for men</h3>
+                <p>Category: Hoodie</p>
+                <p>price: <strong>&#8377;499</strong>  <strike>&#8377;699</strike></p>
+                <p><mark>29% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article> 
+
+              <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/81cQg40PI7L._SX679_.jpg" width="400" height="400" alt="">
+                   
+                    
+                    <figcaption>orange street style unisex cap</figcaption>
+                </figure>
+                <h3> orange stylish cap</h3>
+                <p>Category: unisex cap</p>
+                <p>price: <strong>&#8377;199</strong>  <strike>&#8377;299</strike></p>
+                <p><mark>33% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article>
+
+                   <article>
+                <figure>
+                    <img src="https://m.media-amazon.com/images/I/61w6tzMVuRL._SY879_.jpg" width="400" height="600" alt="">
+                   
+                    
+                    <figcaption>Oversized  drop tee volume.3</figcaption>
+                </figure>
+                <h3>Oversized Drop tee volume.3</h3>
+                <p>Category: T-shirts</p>
+                <p>price: <strong>&#8377;799</strong>  <strike>&#8377;1199</strike></p>
+                <p><mark>33% OFF</mark></p>
+                <a href="">veiw details</a>
+                <button>Add to Cart</button>
+            </article>
+            </div>
+
+        </section>
+      </div>
+
+
+        <section class="best-sellers compare-best-seller">
+            <h2>Compare our Best-seller</h2>
+            <p>Not sure what to pick? Here is our side-by-side breakdown.</p>
+              <div class="table-scroll">
+            <table>
+              <tr>
+                <th colspan="4"><center>Product comparision- Top 3 picks</center></th>
+                
+              </tr>
+              <tr>
+                <th>Feature</th>
+                <th>Drop tee vol.3</th>
+                <th>street Hoodie</th>
+                <th>Utility cargo</th>
+              </tr>
+              <tr>
+                <th rowspan="2">Pricing</th>
+                <td>&#8377; 799</td>
+                <td>&#8377; 1199</td>
+                <td>&#8377; 1799</td>
+              </tr>
+              <tr>
+                
+                <td><strike>&#8377; 1119</strike></td>
+                <td><strike>&#8377; 1699</strike></td>
+                <td><strike>&#8377; 1999</strike></td>
+              </tr>
+              <tr>
+                <th>Material</th>
+                <td>100%cotton</td>
+                <td>50%cotton, 50%polyester</td>
+                <td>100%cotton twill</td>
+              </tr>
+              <tr>
+                <th>Available Sizes</th>
+                <td>X, XL, S, XXL</td>
+                <td>L, XL, XXL, XXXL</td>
+                <td>28, 30, 32, 34</td>
+              </tr>
+              <tr>
+                <th>Rating</th>
+                <td>&#9733;&#9733;&#9733;&#9733;&#9733;(4.9)</td>
+                <td>&#9733;&#9733;&#9733;&#9733;&#9734;(4.7)</td>
+                <td>&#9733;&#9733;&#9733;&#9734;&#9734;(4.6)</td>
+              </tr>
+              <tr>
+                <th>Free delivery</th>
+                <td>upto-&#8377; </td>
+                <td>upto-&#8377; 799</td>
+                <td>upto-&#8377; 999</td>
+              </tr>
+              <tr>
+                <th>Best for</th>
+                <td>Style</td>
+                <td>Winter & layering</td>
+                <td>Street Utility</td>
+              </tr>
+            </table>
+            </div>
+
+        </section>
+    </main>
+
+
+
+
+    <footer id="footer">
+        <h3>&copy; 2025 ThreadCo. All rights reserved.</h3>
+        <p><em>Wear the Code. Live the Street.</em></p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms & Condtions</a></li>
+            </ul>
+        </nav>
+        <p>
+            <a href="instagram.com ">Instagram</a> | <a href="x.com">Twitter</a> | <a href="youtube.com">Youtube</a>
+        </p>
+    </footer>
+
+
+</body>
+</html>
